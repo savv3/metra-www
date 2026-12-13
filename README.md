@@ -1,11 +1,12 @@
 # metra-www
 
 The marketing website at https://metra.ax for [Metra](https://github.com/savv3/Metra), in
-Swedish. It is plain HTML and CSS with no build step, no JavaScript, no
+Swedish, with links to the public demo at https://demo.metra.ax. It is plain HTML and CSS with no build step, no JavaScript, no
 cookies, no external fonts and no tracking.
 
 ```
-index.html     the page
+index.html     the front page: what Metra is, who it suits, the features
+priser.html    hosted Metra and its add-ons; prices are left out until the budget is done
 style.css      the styles, with the app's colours and a dark theme
 favicon.svg    the Metra logo, copied from the app
 img/           screenshots of the app, light and dark (WebP)
